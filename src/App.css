@@ -1,0 +1,166 @@
+* {
+    box-sizing: border-box;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1280px;
+    margin: 50px auto 0;
+}
+
+
+
+.top-content {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.news-widget-container {
+    flex: 3 1 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.promo-widget {
+    flex: 1 1 0;
+    border: 1px solid black;
+}
+
+.news-widget-bar {
+    display: flex;
+    height: 20px;
+}
+
+.filters-list {
+    flex: 4;
+
+    border: 1px solid black;
+}
+
+.current-date {
+    flex: 1;
+
+    border: 1px solid black;
+}
+
+.news-item {
+    border: 1px solid black;
+}
+
+.exchange-field {
+    display: flex;
+    gap: 20px;
+}
+
+.exchange-rate-list {
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.exchange-rate {
+    flex: 1 1 0;
+
+    border: 1px solid black;
+}
+
+.exchange-more-btn {
+    border: 1px solid black;
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-body {
+    flex-grow: 1;
+}
+
+.ecosystem-links-container {
+    display: flex;
+    gap: 10px;
+}
+
+.search-form {
+    display: flex;
+}
+
+.search-input {
+    flex-grow: 1;
+}
+
+.search-btn {
+    margin-right: 100px;
+}
+
+.main-advert {
+    height: 100px;
+    border: 1px solid black;
+}
+
+.ecosystem-section {
+    column-count: 3;
+    column-gap: 20px;
+    column-fill: balance;
+}
+
+.ecosystem-section ul {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.ecosystem-section li {
+    display: flex;
+    gap: 10px;
+}
+
+
+.ecosystem-service {
+    position: relative;
+    break-inside: avoid;
+    margin-bottom: 20px;
+
+    border: 1px solid black;
+}
+
+.weather-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.weather-img {
+    width: 80px;
+    height: 80px;
+
+    border: 1px solid black;
+}
+
+.stream-img {
+    height: 20px;
+    width: 20px;
+
+    border: 1px solid black;
+}
+
+.stream-btn {
+    position: absolute;
+    top: 0;
+    left: 200px;
+}
+
